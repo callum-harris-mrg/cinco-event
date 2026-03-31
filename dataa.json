@@ -1,0 +1,116 @@
+{
+  "event": {
+    "title": "Cinco de Mayo",
+    "tagline": "The countdown to Summer is on. We’re kicking off rooftop season with a bang. Join us at The Porch for the ultimate Cinco de Mayo Patio Launch—Toronto’s premier destination for sun, salt, and spirits.",
+    "description": "Rooftop vibes, frozen margs, and the best view of the CN Tower.",
+    "when": "May 5, 2026",
+    "time": "5:00 PM - Late",
+    "where": "The Porch, 250 Adelaide St W, Toronto",
+    "what": ["DJ sets", "Margarita buckets"]
+  },
+  "venue": {
+    "name": "The Porch",
+    "address": "250 Adelaide St W, Toronto",
+    "features": ["Heated Patio", "CN Tower View", "Full Kitchen", "DJs"]
+  },
+  "tickets": [
+    {
+      "type": "Early Bird - General Admission (Apr 5th - Apr 12th)",
+      "price": "$10.00",
+      "url": "https://mrg.tickets.com/cinco-early-bird",
+      "description": [
+        "Standard Entry to the Porch",
+        "1 Welcome Shot",
+        "A Cinco De Mayo Accessory"
+      ],
+      "clickcount": 0
+    },
+    {
+      "type": "General Admission - Tier 1",
+      "status": "Sold out at 75% sold",
+      "price": "$15.00",
+      "url": "https://mrg.tickets.com/cinco-tier1",
+      "description": [
+        "Standard Entry to the Porch",
+        "1 Welcome Shot",
+        "A Cinco De Mayo Accessory"
+      ],
+      "clickcount": 0
+    },
+    {
+      "type": "General Admission - Tier 2",
+      "status": "On sale once 75% of tier 1 is sold",
+      "price": "$20.00",
+      "url": "https://mrg.tickets.com/cinco-tier2",
+      "description": [
+        "Standard Entry to the Porch",
+        "1 Welcome Shot",
+        "A Cinco De Mayo Accessory"
+      ],
+      "clickcount": 0
+    },
+    {
+      "type": "Fiesta Pass",
+      "price": "$25.00",
+      "url": "https://mrg.tickets.com/cinco-fiesta",
+      "includes": [
+        "Standard Entry to the Porch",
+        "1 Welcome Shot",
+        "A Cinco De Mayo Accessory",
+        "Line Pass",
+        "Food item… depends on the menu (taco or churro) or Marg Bucket"
+      ],
+      "clickcount": 0
+    },
+    {
+      "type": "The Four Amigos Package (min 4 → $120)",
+      "minimumGuests": 4,
+      "price": "$30.00",
+      "url": "https://mrg.tickets.com/cinco-amigos",
+      "includes": [
+        "Per person ($120 total for 4)",
+        "Standard Entry to the Porch for 4",
+        "Reserved Table",
+        "Margarita Buckets",
+        "Cinco De Mayo Accessories"
+      ],
+      "clickcount": 0
+    }
+  ],
+  "gallery": [
+    {
+      "src": "/gallery/28_06_25-217%201.png",
+      "alt": "The Porch rooftop patio and CN Tower views"
+    },
+    {
+      "src": "/gallery/12_07_25-53%201.png",
+      "alt": "Guests on the patio"
+    },
+    {
+      "src": "/gallery/12_07_25-60%201.png",
+      "alt": "Evening at The Porch"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where is the event?",
+      "answer": "The Porch at 250 Adelaide St W, Toronto — rooftop patio with views of the CN Tower."
+    },
+    {
+      "question": "What time does it start?",
+      "answer": "The event runs from 5:00 PM until late on May 5, 2026. Check your ticket for exact entry details."
+    },
+    {
+      "question": "What is included with General Admission?",
+      "answer": "Standard entry to the patio, one welcome shot, and a Cinco de Mayo accessory. Higher tiers include extras like line passes and food or drink features — see ticket descriptions on the Tickets page."
+    },
+    {
+      "question": "What is the refund policy?",
+      "answer": "Ticket policies are set by the ticket provider. Contact the link on your confirmation email or the venue for questions about transfers or refunds."
+    },
+    {
+      "question": "Is there a dress code?",
+      "answer": "Festive casual — Cinco de Mayo colours and rooftop vibes welcome. Wear comfortable shoes for the patio."
+    }
+  ]
+}
